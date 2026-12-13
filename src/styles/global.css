@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* Design tokens: "Rubric" Christmas card — crimson ink on cream paper. */
+@theme {
+	/* Type */
+	--font-display: "Newsreader", serif;
+	--font-headline: "Newsreader", serif;
+	--font-title: "EB Garamond", serif;
+	--font-body: "EB Garamond", serif;
+	--font-label: "EB Garamond", serif;
+
+	--text-display-lg: 48px;
+	--text-display-lg--line-height: 54px;
+	--text-display-lg--letter-spacing: -0.75px;
+	--text-display-lg--font-weight: 300;
+
+	--text-display-lg-mobile: 32px;
+	--text-display-lg-mobile--line-height: 38px;
+	--text-display-lg-mobile--letter-spacing: -0.5px;
+	--text-display-lg-mobile--font-weight: 300;
+
+	--text-headline-lg: 34px;
+	--text-headline-lg--line-height: 40px;
+	--text-headline-lg--letter-spacing: -0.25px;
+	--text-headline-lg--font-weight: 400;
+
+	--text-headline-lg-mobile: 26px;
+	--text-headline-lg-mobile--line-height: 32px;
+	--text-headline-lg-mobile--letter-spacing: -0.25px;
+	--text-headline-lg-mobile--font-weight: 400;
+
+	--text-headline-md: 24px;
+	--text-headline-md--line-height: 30px;
+	--text-headline-md--font-weight: 400;
+
+	--text-title-lg: 22px;
+	--text-title-lg--line-height: 28px;
+	--text-title-lg--letter-spacing: 0.25px;
+	--text-title-lg--font-weight: 500;
+
+	--text-body-lg: 19px;
+	--text-body-lg--line-height: 28px;
+	--text-body-lg--letter-spacing: 0.1px;
+
+	--text-body-md: 16px;
+	--text-body-md--line-height: 24px;
+	--text-body-md--letter-spacing: 0.1px;
+
+	--text-label-lg: 14px;
+	--text-label-lg--line-height: 20px;
+	--text-label-lg--letter-spacing: 2.2px;
+	--text-label-lg--font-weight: 500;
+
+	--text-label-sm: 12px;
+	--text-label-sm--line-height: 16px;
+	--text-label-sm--letter-spacing: 1.8px;
+	--text-label-sm--font-weight: 500;
+
+	/* Spacing */
+	--spacing-gutter-xs: 4px;
+	--spacing-gutter-sm: 8px;
+	--spacing-gutter-md: 16px;
+	--spacing-gutter-lg: 24px;
+	--spacing-gutter-xl: 32px;
+	--spacing-section: 48px;
+	--spacing-page-margin: 24px;
+
+	/* Light (paper) palette */
+	--color-ink-muted: #a95a5e;
+	--color-ink-rule: #d9b8b6;
+	--color-wax-seal: #8b1e24;
+	--color-light-primary: #6b0210;
+	--color-light-on-primary: #ffffff;
+	--color-light-primary-container: #8b1e24;
+	--color-light-on-primary-container: #fff5f4;
+	--color-light-secondary: #8a4d4b;
+	--color-light-on-secondary: #ffffff;
+	--color-light-secondary-container: #f5dfdd;
+	--color-light-on-secondary-container: #522120;
+	--color-light-surface: #faf5ec;
+	--color-light-surface-dim: #efe4d3;
+	--color-light-surface-bright: #fffdf9;
+	--color-light-surface-container-lowest: #fffdf9;
+	--color-light-surface-container-low: #f5ede0;
+	--color-light-surface-container: #efe4d3;
+	--color-light-surface-container-high: #e8dac5;
+	--color-light-surface-container-highest: #dfceb6;
+	--color-light-on-surface: #6b0210;
+	--color-light-on-surface-variant: #7a3a3d;
+	--color-light-outline: #8b1e24;
+	--color-light-outline-variant: #d9b8b6;
+
+	/* Dark (midnight) palette */
+	--color-dark-primary: #ffb3b0;
+	--color-dark-on-primary: #68000f;
+	--color-dark-primary-container: #8b1e24;
+	--color-dark-on-primary-container: #ffdad8;
+	--color-dark-secondary: #e29895;
+	--color-dark-on-secondary: #522120;
+	--color-dark-secondary-container: #6e3635;
+	--color-dark-on-secondary-container: #ffdad8;
+	--color-dark-surface: #1c1110;
+	--color-dark-surface-dim: #160b0b;
+	--color-dark-surface-bright: #342726;
+	--color-dark-surface-container-lowest: #160b0b;
+	--color-dark-surface-container-low: #241918;
+	--color-dark-surface-container: #291d1c;
+	--color-dark-surface-container-high: #342726;
+	--color-dark-surface-container-highest: #3f3131;
+	--color-dark-on-surface: #f4dddc;
+	--color-dark-on-surface-variant: #dfbfbd;
+	--color-dark-outline: #a68a88;
+	--color-dark-outline-variant: #584140;
+
+	/* Sharp, printed corners */
+	--radius-sm: 0px;
+	--radius-md: 0px;
+	--radius-lg: 0px;
+	--radius-xl: 0px;
+	--radius-2xl: 0px;
+	--radius-3xl: 0px;
+}
+
+@layer base {
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		min-height: 100%;
+	}
+}
