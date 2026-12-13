@@ -10,6 +10,11 @@ const {
 	title = 'Feliz Navidad — Familia Ayala',
 	description = 'La familia Ayala te invita a su fiesta navideña. 24 de diciembre, 8:00 p. m.',
 } = Astro.props;
+
+// GitHub Pages may provide a base path without a trailing slash.
+const base = import.meta.env.BASE_URL.endsWith('/')
+	? import.meta.env.BASE_URL
+	: `${import.meta.env.BASE_URL}/`;
 ---
 
 <!doctype html>
@@ -20,8 +25,8 @@ const {
 		<meta name="description" content={description} />
 		<meta name="theme-color" content="#1c1110" />
 		<meta name="generator" content={Astro.generator} />
-		<link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
-		<link rel="icon" href={`${import.meta.env.BASE_URL}favicon.ico`} />
+		<link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+		<link rel="icon" href={`${base}favicon.ico`} />
 		<title>{title}</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
