@@ -160,13 +160,16 @@ import iglesia from '../assets/images/Grabado clásico de iglesia bajo estrella 
 
 	.folding-card {
 		transform-style: preserve-3d;
-		transform: rotate(-8deg) translateX(0);
-		transition: transform 900ms cubic-bezier(0.68, -0.35, 0.265, 1.35);
-		animation: cardIn 900ms cubic-bezier(0.22, 1, 0.36, 1);
+		/* El transform queda fijo: solo la portada gira en 3D */
+		transform: rotate(-8deg) translate(0);
+		translate: 0 0;
+		transition: translate 900ms cubic-bezier(0.68, -0.35, 0.265, 1.35);
+		animation: cardIn 700ms ease-out;
 	}
 
+	/* El desplazamiento va aparte para no tocar el transform */
 	.folding-stage[data-open="true"] .folding-card {
-		transform: rotate(0deg) translateX(50%);
+		translate: 50% 0;
 	}
 
 	.card-front-leaf {
@@ -225,11 +228,9 @@ import iglesia from '../assets/images/Grabado clásico de iglesia bajo estrella 
 	@keyframes cardIn {
 		0% {
 			opacity: 0;
-			transform: rotate(-8deg) translateY(-48px);
 		}
 		100% {
 			opacity: 1;
-			transform: rotate(-8deg) translateY(0);
 		}
 	}
 
