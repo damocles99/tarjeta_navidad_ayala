@@ -175,7 +175,8 @@ import iglesia from '../assets/images/Grabado clásico de iglesia bajo estrella 
 	.card-front-leaf {
 		transform-origin: left center;
 		transform-style: preserve-3d;
-		transform: rotateY(-14deg);
+		/* Cerrada queda plana: sin deformación de perspectiva en la portada */
+		transform: rotateY(0deg);
 		transition: transform 950ms ease-in-out;
 	}
 
